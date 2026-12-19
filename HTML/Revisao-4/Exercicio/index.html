@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Candidatura</title>
+</head>
+<body style="display: flex; flex-direction: column; align-items: center;">
+    <h1 style="margin-bottom: 15px;">Formulário de Candidatura</h1>
+
+    <form style="background-color: lightgray; width: 450px; height: 370px; border-radius: 10px;">
+        <br>
+        <label for="name" style="margin-left: 30px;">Nome:</label>
+        <input type="text" id="name" style="margin-bottom: 15px;">
+        <br>
+
+        <label for="email" style="margin-left: 30px;">Email:</label>
+        <input type="email" id="email" style="margin-bottom: 15px;">
+        <br>
+
+        <label for="cargo" style="margin-left: 30px;">Cargo de Tecnologia:</label>
+            <select name="cargos" id="cargo" style="margin-bottom: 15px;">
+                <option value="P-DSV">Pessoa Desenvolvedora</option>
+                <option value="A-SIS">Analista de Sistemas</option>
+                <option value="ADM-BD-">Administrador(a) de Banco de Dados</option>
+                <option value="TEST">Testador</option>
+            </select>
+        <br>
+
+        <label for="" style="margin-left: 30px;">Gênero:</label>
+
+            <input type="radio" name="sexo" id="masculino" style="margin-bottom: 15px;">
+            <label for="masculino">Masculino</label>
+
+            <input type="radio" name="sexo" id="feminino">
+            <label for="feminino">Feminino</label>
+
+            <input type="radio" name="sexo" id="outro">
+            <label for="outro">Outro</label>
+        <br>
+
+        <label for="" style="margin-left: 30px;">Unidade de Interesse:</label>
+
+            <input type="checkbox" name="unidade" id="Fortaleza" style="margin-bottom: 15px;">
+            <label for="Fortaleza">Fortaleza</label>
+
+            <input type="checkbox" name="unidade" id="Caucaia">
+            <label for="Caucaia">Caucaia</label>
+
+            <input type="checkbox" name="unidade" id="Eusébio">
+            <label for="Eusébio">Eusébio</label>
+        <br>
+
+        <label for="VC" style="margin-left: 30px;">Fale mais sobre você:</label>
+        <br>
+        <textarea id="VC" cols="50" rows="5" style="margin-left: 30px; margin-bottom: 15px;"></textarea>
+        <br>
+
+        <input type="button" value="Enviar" style="margin-left: 30px;">
+    </form>
+</body>
+</html>
